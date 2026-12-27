@@ -1,6 +1,20 @@
 # UE5 Portfolio Project: Blind Protagonist & Guide Dog System
 
 **👉 [Click Here to Watch the Technical & Gameplay Demo on YouTube](https://youtu.be/8wcCgXnQruQ)**
+## Try the project or review the portfolio
+
+- **Quickest review:** use the video above and the screenshots / interactive Blueprint graphs below.
+- **Local editor:** the checked-in `BeyondSight.uproject` targets Unreal Engine 5.6. Install Git LFS and use an Unreal Engine installation with the required plugins (`ModelingToolsEditorMode`, `GameplayStateTree`, `PCG`, and `LudusAI`).
+
+```bash
+git lfs install
+git clone https://github.com/jokerwolf0917/UE5Game-BeyondSight-Demo.git
+cd UE5Game-BeyondSight-Demo
+git lfs pull
+```
+
+Open `BeyondSight.uproject` in the editor. The checked-in level is `Content/BeyondSight/Maps/Home.umap`. The repository contains Git LFS pointers for Unreal assets and screenshots, so a plain archive without the LFS content may not be usable. No packaged game release is currently provided here. If assets cannot be downloaded or a required plugin is unavailable, use the video and Blueprint links for the portfolio walkthrough.
+
 ## 📖 Project Overview
 This project is a third-person narrative game prototype developed in **Unreal Engine 5**. It features a unique non-photorealistic rendering style to simulate the experience of a blind protagonist and implements a robust dual-character control system (Human & Guide Dog).
 
@@ -74,7 +88,7 @@ To ensure scalability, all interactive objects (Doors, Story Items, NPCs) implem
 ---
 
 ## 🛠 Tools & Technologies
-* **Engine:** Unreal Engine 5.4
+* **Engine:** Unreal Engine 5.6 (checked-in project descriptor)
 * **Language:** Blueprints (Visual Scripting), HLSL (Custom Nodes in Materials)
 * **Version Control:** Git
 * **IDE:** Rider / Visual Studio
